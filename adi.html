@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <div class="converter">
+     <h1>Currency Converter</h1>
+      
+  
+      <form id="converterForm">
+        <input 
+            type="number" 
+            id="amount" 
+            placeholder="Enter amount"
+            required
+        >
+        <br><br>
+
+        <select class="fromCurrency">
+            <option value="USD">USD</option>
+            <option value="INR">INR</option>
+            <option value="EUR">EUR</option>
+            <option value="GBP">GBP</option>
+        </select>
+
+        <span> to </span>
+
+        <select class="toCurrency">
+            <option value="INR">INR</option>
+            <option value="USD">USD</option>
+            <option value="EUR">EUR</option>
+            <option value="GBP">GBP</option>
+        </select>
+
+        <br><br>
+
+        <button type="button">Convert</button>
+     </form>
+    
+     <h2>Result</h2>
+     <p id="result">---</p>
+    </div>
+<script src="ga.js"></script>
+</body>
+</html>
+
+
